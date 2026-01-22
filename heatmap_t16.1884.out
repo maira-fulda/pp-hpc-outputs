@@ -1,0 +1,36 @@
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0714 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0718 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0716 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0715 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0717 s
+

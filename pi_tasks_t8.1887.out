@@ -1,0 +1,61 @@
+========================================
+Run 1/5:
+Average pi: 3.1415926536
+Thread 0 computed 1258 tasks
+Thread 1 computed 1233 tasks
+Thread 2 computed 1274 tasks
+Thread 3 computed 1239 tasks
+Thread 4 computed 1225 tasks
+Thread 5 computed 1258 tasks
+Thread 6 computed 1262 tasks
+Thread 7 computed 1251 tasks
+Execution took 6.8875 s
+
+Run 2/5:
+Average pi: 3.1415926536
+Thread 0 computed 1250 tasks
+Thread 1 computed 1233 tasks
+Thread 2 computed 1257 tasks
+Thread 3 computed 1243 tasks
+Thread 4 computed 1254 tasks
+Thread 5 computed 1255 tasks
+Thread 6 computed 1236 tasks
+Thread 7 computed 1272 tasks
+Execution took 6.9091 s
+
+Run 3/5:
+Average pi: 3.1415926536
+Thread 0 computed 1278 tasks
+Thread 1 computed 1246 tasks
+Thread 2 computed 1244 tasks
+Thread 3 computed 1247 tasks
+Thread 4 computed 1245 tasks
+Thread 5 computed 1228 tasks
+Thread 6 computed 1255 tasks
+Thread 7 computed 1257 tasks
+Execution took 6.9171 s
+
+Run 4/5:
+Average pi: 3.1415926536
+Thread 0 computed 1263 tasks
+Thread 1 computed 1252 tasks
+Thread 2 computed 1248 tasks
+Thread 3 computed 1245 tasks
+Thread 4 computed 1232 tasks
+Thread 5 computed 1259 tasks
+Thread 6 computed 1234 tasks
+Thread 7 computed 1267 tasks
+Execution took 6.9079 s
+
+Run 5/5:
+Average pi: 3.1415926536
+Thread 0 computed 1245 tasks
+Thread 1 computed 1257 tasks
+Thread 2 computed 1257 tasks
+Thread 3 computed 1257 tasks
+Thread 4 computed 1234 tasks
+Thread 5 computed 1245 tasks
+Thread 6 computed 1256 tasks
+Thread 7 computed 1249 tasks
+Execution took 6.8912 s
+

@@ -1,0 +1,31 @@
+========================================
+Run 1/5:
+Average pi: 3.1415926536
+Thread 0 computed 4973 tasks
+Thread 1 computed 5027 tasks
+Execution took 28.1758 s
+
+Run 2/5:
+Average pi: 3.1415926536
+Thread 0 computed 4984 tasks
+Thread 1 computed 5016 tasks
+Execution took 28.0312 s
+
+Run 3/5:
+Average pi: 3.1415926536
+Thread 0 computed 5035 tasks
+Thread 1 computed 4965 tasks
+Execution took 28.0246 s
+
+Run 4/5:
+Average pi: 3.1415926536
+Thread 0 computed 4988 tasks
+Thread 1 computed 5012 tasks
+Execution took 28.0365 s
+
+Run 5/5:
+Average pi: 3.1415926536
+Thread 0 computed 4982 tasks
+Thread 1 computed 5018 tasks
+Execution took 27.9612 s
+

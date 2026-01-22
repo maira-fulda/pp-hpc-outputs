@@ -1,0 +1,26 @@
+========================================
+Run 1/5:
+Average pi: 3.1415926536
+Thread 0 computed 10000 tasks
+Execution took 28.1698 s
+
+Run 2/5:
+Average pi: 3.1415926536
+Thread 0 computed 10000 tasks
+Execution took 28.1087 s
+
+Run 3/5:
+Average pi: 3.1415926536
+Thread 0 computed 10000 tasks
+Execution took 28.4822 s
+
+Run 4/5:
+Average pi: 3.1415926536
+Thread 0 computed 10000 tasks
+Execution took 28.2422 s
+
+Run 5/5:
+Average pi: 3.1415926536
+Thread 0 computed 10000 tasks
+Execution took 28.1139 s
+

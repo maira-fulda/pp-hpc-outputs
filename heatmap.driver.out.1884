@@ -1,0 +1,273 @@
+========================================
+Testing with 1 threads
+Output: /home/fd0002120/out/heatmap_t1.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=1, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.8847 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=1, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.8826 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=1, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.8845 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=1, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.8846 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=1, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.8878 s
+
+========================================
+Testing with 2 threads
+Output: /home/fd0002120/out/heatmap_t2.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=2, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.4499 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=2, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.4513 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=2, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.4511 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=2, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.4506 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=2, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.4508 s
+
+========================================
+Testing with 4 threads
+Output: /home/fd0002120/out/heatmap_t4.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=4, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.2376 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=4, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.2374 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=4, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.2376 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=4, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.2358 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=4, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.2370 s
+
+========================================
+Testing with 8 threads
+Output: /home/fd0002120/out/heatmap_t8.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=8, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.1265 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=8, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.1261 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=8, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.1264 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=8, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.1263 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=8, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.1264 s
+
+========================================
+Testing with 16 threads
+Output: /home/fd0002120/out/heatmap_t16.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0714 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0718 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0716 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0715 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=16, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0717 s
+
+========================================
+Testing with 32 threads
+Output: /home/fd0002120/out/heatmap_t32.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=32, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0459 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=32, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0454 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=32, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0456 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=32, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0452 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=32, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0455 s
+
+========================================
+Testing with 64 threads
+Output: /home/fd0002120/out/heatmap_t64.1884.out
+========================================
+Run 1/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=64, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0307 s
+
+Run 2/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=64, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0297 s
+
+Run 3/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=64, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0293 s
+
+Run 4/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=64, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0295 s
+
+Run 5/5:
+Starting heatmap_analysis
+Parameters: columns=1024, rows=786, seed=123, lower=0, upper=100, window_height=55, verbose=0, num_threads=64, work_factor=100
+
+Total hotspots: 151963
+Execution took 0.0295 s
+
